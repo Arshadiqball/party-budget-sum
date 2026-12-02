@@ -1,0 +1,13 @@
+{
+  "rows": [
+    {
+      "name": "cake",
+      "amount": 80
+    },
+    {
+      "name": "plates",
+      "amount": 20
+    }
+  ],
+  "total": 100
+}
